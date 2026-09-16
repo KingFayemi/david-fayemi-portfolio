@@ -1049,14 +1049,20 @@ class Component extends DCLogic {
     });
     const listInner = wk.querySelector('.work-list > div');
     if (listInner && listItems.length && !mobile) {
-      const focus = captionIdx;
-      const focusEl = listItems[focus];
-      if (focusEl) {
-        const listBox = listInner.parentElement;
+      // Follow scroll only. Shifting the list to a hovered title pulls that
+      // row out from under the cursor (worst on the last item) and the
+      // enter/leave loop makes the whole section flicker.
+      const focusEl = listItems[this._workCaptionIndex(scrollP, null, n)];
+      const listBox = listInner.parentElement;
+      const overflow = listInner.scrollHeight - listBox.clientHeight;
+      if (focusEl && overflow > 1) {
         const offset = focusEl.offsetTop - Math.max(0, (listBox.clientHeight - focusEl.offsetHeight) * 0.38);
-        listInner.style.transform = 'translateY(' + (-Math.max(0, offset)).toFixed(1) + 'px)';
-        listInner.style.transition = 'none';
+        const y = Math.min(Math.max(0, offset), overflow);
+        listInner.style.transform = 'translateY(' + (-y).toFixed(1) + 'px)';
+      } else {
+        listInner.style.transform = '';
       }
+      listInner.style.transition = 'none';
     } else if (listInner) {
       listInner.style.transform = '';
       listInner.style.transition = '';
