@@ -1,6 +1,6 @@
 # David Fayemi
 
-> UK-based Senior Product Designer specializing in fintech and design systems. At LemFi, David joined in 2023 on remittance before moving to Credit, where he now leads design for the credit suite and the next-gen design system, building credit products that include the people the system was never built for.
+> UK-based Senior Product Designer specializing in fintech and design systems. David joined LemFi in 2023 on remittance before moving to Credit, where he led design for the credit suite and the next-gen design system, building credit products that include the people the system was never built for.
 
 ## About
 
@@ -8,7 +8,7 @@ I'm a senior product designer who builds financial products for people the syste
 
 Fintech is where I've spent most of my career: remittance, credit, lending, and banking for markets where trust and clarity matter most.
 
-At LemFi I joined as a Senior Product Designer in 2023, starting on remittance before moving to Credit. I now lead design for the credit suite and our next-gen design system, including extending our tooling into AI workflows so teams ship on-brand work faster.
+I joined LemFi as a Senior Product Designer in 2023, starting on remittance before moving to Credit, where I led design for the credit suite and our next-gen design system, including extending our tooling into AI workflows so teams ship on-brand work faster.
 
 I also host The BluePrint Series, published Road Guide to Design Systems, and mentor designers through communities like Roadtrip and HNG.
 
@@ -24,7 +24,7 @@ I also host The BluePrint Series, published Road Guide to Design Systems, and me
 
 ## Experience
 
-- LemFi — Senior Product Designer (2023–Present)
+- LemFi — Senior Product Designer (2023–2026)
 - Rayna UI — Design System Lead (2023–2024)
 - Zazuu — Senior Product Designer (2021–2023)
 - Renmoney — Senior Product Designer, Contract (2022)
