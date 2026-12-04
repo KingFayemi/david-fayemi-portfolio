@@ -8,6 +8,8 @@ I'm a senior product designer who builds financial products for people the syste
 
 Fintech is where I've spent most of my career: remittance, credit, lending, and banking for markets where trust and clarity matter most.
 
+I'm a Senior Product Designer on the Receive team at [Wise](https://wise.com/).
+
 I joined LemFi as a Senior Product Designer in 2023, starting on remittance before moving to Credit, where I led design for the credit suite and our next-gen design system, including extending our tooling into AI workflows so teams ship on-brand work faster.
 
 I also host The BluePrint Series, published Road Guide to Design Systems, and mentor designers through communities like Roadtrip and HNG.
@@ -24,6 +26,7 @@ I also host The BluePrint Series, published Road Guide to Design Systems, and me
 
 ## Experience
 
+- Wise — Senior Product Designer, Receive (2026–Present)
 - LemFi — Senior Product Designer (2023–2026)
 - Rayna UI — Design System Lead (2023–2024)
 - Zazuu — Senior Product Designer (2021–2023)
