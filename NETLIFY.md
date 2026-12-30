@@ -28,3 +28,13 @@ python3 -m http.server 8080
 ```
 
 Open http://localhost:8080/
+
+## Password protection (LemFi case study only)
+
+`netlify/edge-functions/protect.js` gates **`/work/lemfi-credit.html`** and LemFi case-study assets. The homepage, preview thumbnails, and other projects stay public.
+
+1. Netlify → **Site configuration** → **Environment variables**
+2. Add **`LEMFI_BASIC_PASSWORD`** (required to enable the gate) and optional **`LEMFI_BASIC_USERNAME`** (defaults to `lemfi`)
+3. **Save** and redeploy
+
+Until `LEMFI_BASIC_PASSWORD` is set, the LemFi page stays public. Local `python3 -m http.server` is never gated.

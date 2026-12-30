@@ -2,6 +2,19 @@
   publish = "."
   command = ""
 
+[[edge_functions]]
+  function = "protect"
+  path = "/work/lemfi-credit.html"
+
+[[edge_functions]]
+  function = "protect"
+  path = "/assets/projects/lemfi-credit/*"
+  excludedPath = [
+    "/assets/projects/lemfi-credit/preview.png",
+    "/assets/projects/lemfi-credit/preview.jpg",
+    "/assets/projects/lemfi-credit/preview.svg",
+  ]
+
 [[headers]]
   for = "/*"
   [headers.values]

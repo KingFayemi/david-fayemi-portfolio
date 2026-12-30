@@ -1,6 +1,6 @@
 # David Fayemi
 
-> UK-based Senior Product Designer specializing in fintech and design systems. David joined LemFi in 2023 on remittance before moving to Credit, where he led design for the credit suite and the next-gen design system, building credit products that include the people the system was never built for.
+> UK-based Senior Product Designer at Wise, specializing in fintech and design systems. Before Wise, David spent three years at LemFi on remittance and Credit, where he led design for the credit suite and the next-gen design system.
 
 ## About
 
@@ -10,7 +10,7 @@ Fintech is where I've spent most of my career: remittance, credit, lending, and 
 
 I'm a Senior Product Designer on the Receive team at [Wise](https://wise.com/).
 
-I joined LemFi as a Senior Product Designer in 2023, starting on remittance before moving to Credit, where I led design for the credit suite and our next-gen design system, including extending our tooling into AI workflows so teams ship on-brand work faster.
+At LemFi I spent three years on remittance and Credit, where I led design for the credit suite and our next-gen design system, including extending our tooling into AI workflows so teams ship on-brand work faster.
 
 I also host The BluePrint Series, published Road Guide to Design Systems, and mentor designers through communities like Roadtrip and HNG.
 
